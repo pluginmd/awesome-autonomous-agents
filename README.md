@@ -17,6 +17,7 @@ Autonomous agents are programs, powered by AI, that when given an objective are 
 - [JARVIS](https://github.com/microsoft/JARVIS)
 - [LightAgent](https://github.com/wanxingai/LightAgent)
 - [HuggingGPT: Solving AI Tasks with ChatGPT and its Friends in HuggingFace](https://arxiv.org/abs/2303.17580)
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Open-source clinical decision reference & zero-auth Remote MCP platform (`https://healthvietnam.com/mcp`, 12 read-only tools) exposing 60 browser-private clinical calculators, 52 evidence-based quizzes (28 specialties), 5 `SKILL.md` clinical/nutrition skills, 134,700+ Vietnam medical/BHYT facilities, and localized Methodology Centers across 15 languages (educational reference only, Zero-PHI)
 ### Blog posts
 
 - [The Complete Beginners Guide To Autonomous Agents](https://www.mattprd.com/p/the-complete-beginners-guide-to-autonomous-agents)
